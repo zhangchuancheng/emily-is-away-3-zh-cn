@@ -1,0 +1,12 @@
+/build/
+/play/
+/saves/
+/trial/
+/work/
+*.log
+*.exe
+*.pdb
+*.dll
+!/lib/Mono.Cecil.dll
+Thumbs.db
+.DS_Store

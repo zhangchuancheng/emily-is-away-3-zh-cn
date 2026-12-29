@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd -text whitespace=cr-at-eol
+*.tsv -text whitespace=-trailing-space
+*.dll binary
+*.sdf binary
+*.txt -text
