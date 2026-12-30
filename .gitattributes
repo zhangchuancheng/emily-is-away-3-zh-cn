@@ -4,3 +4,5 @@
 *.dll binary
 *.sdf binary
 *.txt -text
+使用说明.txt -text whitespace=cr-at-eol
+*.png binary
